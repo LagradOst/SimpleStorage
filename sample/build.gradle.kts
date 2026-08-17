@@ -9,7 +9,7 @@ android {
   namespace = "com.anggrayudi.storage.sample"
   compileSdk = 37
 
-  signingConfigs {
+  /*signingConfigs {
     val debugKeystore =
       file(
         "${System.getProperty("user.home")}${File.separator}.android${File.separator}debug.keystore"
@@ -26,7 +26,7 @@ android {
       storePassword = "android"
       storeFile = debugKeystore
     }
-  }
+  }*/
 
   defaultConfig {
     applicationId = "com.anggrayudi.storage.sample"
@@ -39,11 +39,11 @@ android {
   }
 
   buildTypes {
-    debug { signingConfig = signingConfigs.getByName("debug") }
+    debug { /*signingConfig = signingConfigs.getByName("debug")*/ }
     release {
       isMinifyEnabled = true
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-      signingConfig = signingConfigs.getByName("release")
+      /*signingConfig = signingConfigs.getByName("release")*/
     }
   }
 
